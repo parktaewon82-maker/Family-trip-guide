@@ -63,8 +63,8 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://parktaewon82-maker.github.io/family-trip-guide/sitemap.xml
+Sitemap: https://parktaewon82-maker.github.io/Family-trip-guide/sitemap.xml
 
 # AI 에이전트용 요약 문서
-# https://parktaewon82-maker.github.io/family-trip-guide/llms.txt
-# https://parktaewon82-maker.github.io/family-trip-guide/llms-full.txt
+# https://parktaewon82-maker.github.io/Family-trip-guide/llms.txt
+# https://parktaewon82-maker.github.io/Family-trip-guide/llms-full.txt

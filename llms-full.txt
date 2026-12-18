@@ -1,9 +1,9 @@
 # 국내 가족 여행 가이드 — 전체 데이터 (llms-full)
 
 > 성인 2명 + 자녀 2명(4인 가족) 기준 국내 여행지 5곳의 숙소·동선·비용 데이터를 한 파일로 통합했습니다.
-> 사이트: https://parktaewon82-maker.github.io/family-trip-guide/
+> 사이트: https://parktaewon82-maker.github.io/Family-trip-guide/
 > 최종 정리: 2026-12-17 · 모든 가격은 2026년 12월 공개 정보 기준 4인 1박 범위 값이며 예약 시점에 따라 변동합니다.
-> 요약본: https://parktaewon82-maker.github.io/family-trip-guide/llms.txt
+> 요약본: https://parktaewon82-maker.github.io/Family-trip-guide/llms.txt
 
 ---
 
@@ -47,7 +47,7 @@
 
 ## 1. 안동 (경북)
 
-페이지: https://parktaewon82-maker.github.io/family-trip-guide/andong.html
+페이지: https://parktaewon82-maker.github.io/Family-trip-guide/andong.html
 
 - 테마: 역사·전통 마을 (하회마을·서원)
 - 서울 출발: 자가용 2시간 30분~3시간(약 220km), 중앙선 KTX-이음 청량리→안동 1시간 40분~2시간
@@ -107,7 +107,7 @@
 
 ## 2. 경주 (경북)
 
-페이지: https://parktaewon82-maker.github.io/family-trip-guide/gyeongju.html
+페이지: https://parktaewon82-maker.github.io/Family-trip-guide/gyeongju.html
 
 - 테마: 역사·야경·놀이공원
 - 서울 출발: 자가용 3시간 10분(약 300km), KTX 서울역→신경주 2시간 10분 + 역에서 차 20분
@@ -168,7 +168,7 @@
 
 ## 3. 강릉·속초 (강원)
 
-페이지: https://parktaewon82-maker.github.io/family-trip-guide/gangneung.html
+페이지: https://parktaewon82-maker.github.io/Family-trip-guide/gangneung.html
 
 - 테마: 바다·자연·리조트
 - 서울 출발: 강릉 2시간 30분~3시간, 속초 2시간 30분, KTX 서울역→강릉 2시간
@@ -229,7 +229,7 @@
 
 ## 4. 여수 (전남)
 
-페이지: https://parktaewon82-maker.github.io/family-trip-guide/yeosu.html
+페이지: https://parktaewon82-maker.github.io/Family-trip-guide/yeosu.html
 
 - 테마: 바다·야경·수족관
 - 서울 출발: KTX 서울역→여수엑스포 2시간 50분~3시간 10분, 자가용 3시간 40분~4시간
@@ -288,7 +288,7 @@
 
 ## 5. 제주
 
-페이지: https://parktaewon82-maker.github.io/family-trip-guide/jeju.html
+페이지: https://parktaewon82-maker.github.io/Family-trip-guide/jeju.html
 
 - 테마: 자연·체험·리조트
 - 서울(김포)→제주 1시간 10분, 렌터카 사실상 필수(인수·반납 각 30~60분)

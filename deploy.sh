@@ -7,7 +7,7 @@
 set -uo pipefail
 
 OWNER="parktaewon82-maker"
-REPO="family-trip-guide"
+REPO="Family-trip-guide"
 BRANCH="main"
 URL="https://${OWNER}.github.io/${REPO}/"
 API_URL="https://api.github.com/repos/${OWNER}/${REPO}/pages"
@@ -22,7 +22,7 @@ if ! gh repo view "${OWNER}/${REPO}" --json name,visibility,viewerPermission 2>/
   echo "  사유: $(cat /tmp/ftg_err)"
   cat <<'EOS'
   → 해결:
-    (1) https://github.com/new 에서 Repository name = family-trip-guide,
+    (1) https://github.com/new 에서 Repository name = Family-trip-guide,
         Public, "Add a README file" 체크 해제 후 Create repository
     (2) Pickle 앱 → GitHub 연결 설정에서 해당 저장소를 연결에 추가
         (또는 https://github.com/apps/pickle/installations/new 에서 저장소 선택)

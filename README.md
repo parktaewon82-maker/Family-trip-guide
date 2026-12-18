@@ -1,8 +1,8 @@
-# 국내 가족 여행 가이드 (family-trip-guide)
+# 국내 가족 여행 가이드 (Family-trip-guide)
 
 성인 2명 + 자녀 2명(4인 가족) 기준 국내 여행지 5곳의 **숙소 비교표·시간대별 동선·아이 동반 식당·체험·계절 팁**을 정리한 정적 사이트입니다. GitHub Pages로 배포되며, 검색엔진과 AI 에이전트 크롤러를 위해 `llms.txt` / `llms-full.txt` / `robots.txt` / `sitemap.xml`을 함께 제공합니다.
 
-- 배포 주소: https://parktaewon82-maker.github.io/family-trip-guide/
+- 배포 주소: https://parktaewon82-maker.github.io/Family-trip-guide/
 - 최종 정리: 2026-12-17
 
 ## 페이지
@@ -22,7 +22,7 @@
 
 ## 구조 원칙
 
-- 순수 정적 파일(HTML/CSS)만 사용. 빌드 도구 없음. 상대 경로만 사용해 하위 경로 배포(`/family-trip-guide/`)에서도 동작.
+- 순수 정적 파일(HTML/CSS)만 사용. 빌드 도구 없음. 상대 경로만 사용해 하위 경로 배포(`/Family-trip-guide/`)에서도 동작.
 - 모든 페이지 `<head>`에 `<!-- clue-verification-placeholder -->` 주석이 있어, 광고 네트워크(`clue.ad`) 소유 확인 메타 태그·스크립트를 그 자리에 붙일 수 있습니다.
 - 표는 `table-wrap`으로 감싸 모바일에서 가로 스크롤. 인쇄 시 헤더·내비게이션 숨김.
 
